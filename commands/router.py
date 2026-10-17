@@ -42,13 +42,25 @@ def get_intent(command):
     if "what is the date" in command or "today's date" in command:
         return "get_date"
 
-    # Google search
-    if command.startswith("search "):
-        return "google_search"
-
     # YouTube search
+    if command.startswith("search youtube for "):
+        return "youtube_search"
+
     if command.startswith("play "):
         return "youtube_search"
+
+    # Google search
+    if command.startswith("search for "):
+        return "google_search"
+
+    if command.startswith("google "):
+        return "google_search"
+
+    if command.startswith("find "):
+        return "google_search"
+
+    if command.startswith("search "):
+        return "google_search"
 
     # Exit
     if command == "exit":

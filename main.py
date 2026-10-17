@@ -15,11 +15,10 @@ from commands.router import get_intent
 def main():
     # Main function of JARVIS
     speak("Hello! I am Jarvis. How can I help you?")
-    # Speaks the greeting
     print("Hello! I am Jarvis. How can I help you?")
 
-    speak("what are we doing today? sir ")
-    print("what are we doing today? sir ")
+    speak("what are we doing today?sir ")
+    print("what are we doing today?sir ")
 
     while True:
         command = listen()
