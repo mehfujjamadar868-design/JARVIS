@@ -34,6 +34,12 @@ When connected over Wi-Fi to the existing Python JARVIS running on a computer or
 
 The ESP32 should handle the physical controls and peripherals, including the OLED, activation button, RGB status LED, microphone, speaker and buzzer.
 
+## Hardware Prototype
+
+The ESP32 circuit is being designed and tested virtually in Wokwi before moving to physical hardware.
+
+- **Wokwi circuit simulation:** [JARVIS ESP32 Hardware Prototype](https://wokwi.com/projects/482770434431320065)
+
 ## Planned Hardware
 
 - ESP32 development board
@@ -46,7 +52,7 @@ The ESP32 should handle the physical controls and peripherals, including the OLE
 - 4Ω speaker
 - Breadboard, jumper wires and suitable power connections
 
-The circuit will be designed and tested virtually in Wokwi before moving to physical hardware. The final component selection must stay within the budget where practical.
+The final component selection must stay within the budget where practical.
 
 ## Development Roadmap
 
